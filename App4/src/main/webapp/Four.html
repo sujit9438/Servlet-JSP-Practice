@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Data</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+
+    background:
+    radial-gradient(circle at top left, #263c88, transparent 40%),
+    radial-gradient(circle at bottom right, #702c91, transparent 40%),
+    #080d1c;
+}
+
+/* Main Form */
+
+form {
+    width: 420px;
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 22px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Heading */
+
+h1 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+h1 span {
+    color: #8b9cff;
+}
+
+.subtitle {
+    color: #a5aec7;
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+/* Labels */
+
+label {
+    color: #dce2f5;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Input Fields */
+
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 22px;
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+
+    color: white;
+    font-size: 15px;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #8294ff;
+    box-shadow: 0 0 12px rgba(130, 148, 255, 0.4);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+input::placeholder {
+    color: #8993ad;
+}
+
+/* Calculate Button */
+
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 8px;
+
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(118, 75, 162, 0.5);
+}
+
+input[type="submit"]:active {
+    transform: scale(0.97);
+}
+
+/* Footer */
+
+
+
+</style>
+</head>
+
+<body>
+
+<form action="four" method="post">
+
+    <h1>Student <span>Data</span></h1>
+    
+
+    <label>Student Name</label>
+    <input type="text" name="name"
+           placeholder="Enter your full name" required>
+
+    <label>Subject 1</label>
+    <input type="number" name="sub1"
+           placeholder="Enter marks" min="0" max="100" required>
+
+    <label>Subject 2</label>
+    <input type="number" name="sub2"
+           placeholder="Enter marks" min="0" max="100" required>
+
+    <label>Subject 3</label>
+    <input type="number" name="sub3"
+           placeholder="Enter marks" min="0" max="100" required>
+
+    <input type="submit" value="Calculate">
+
+
+</form>
+
+</body>
+</html>
