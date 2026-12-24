@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style type="text/css">
+form {
+	 display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 8px;
+    align-items: center;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    color: #0b1a4a;
+    background: #fde4ec;
+    border: 2px solid #f984ad;
+    border-radius: 10px;
+	
+}
+input[type="submit"] {
+	text-align: center;
+}
+</style>
+</head>
+<body>
+<form action="fs" method="post">
+<label><br>EmpName</label>
+<input type="text" name="name">
+<label><br>EmpId</label>
+<input type="text" name="id">
+<label><br>EmpSal</label>
+<input type="number" name="sal">
+<label><br>EmpExp</label>
+<input type="number" name="exp"><br>
+<input type="submit" value="Submit">
+</form> 
+</body>
+</html>
