@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<style>
+	body {
+		font-family: Arial, sans-serif;
+		background: #f3f4f6;
+		display: flex;
+		justify-content: center;
+		padding: 40px 16px;
+	}
+
+	form {
+		background: #fff;
+		width: 100%;
+		max-width: 420px;
+		padding: 28px 32px;
+		border: 1px solid #e5e7eb;
+		border-radius: 12px;
+		box-sizing: border-box;
+		font-size: 14px;
+	}
+
+	h1 {
+	
+		text-align:center;
+		font-size: 22px;
+		margin: 0 0 8px;
+	}
+
+	label {
+		display: block;
+		margin: 18px 0 6px;
+		font-weight: 600;
+	}
+
+	input[type="text"],
+	select {
+		width: 100%;
+		padding: 10px 12px;
+		border: 1.5px solid #d1d5db;
+		border-radius: 8px;
+		font-size: 14px;
+		box-sizing: border-box;
+	}
+
+	input[type="text"]:focus,
+	select:focus {
+		outline: none;
+		border-color: #2563eb;
+	}
+
+	input[type="radio"] {
+		margin: 0 4px 0 16px;
+		accent-color: #2563eb;
+	}
+
+	label + input[type="radio"] {
+		margin-left: 0;
+	}
+
+	input[type="submit"] {
+		width: 100%;
+		margin-top: 28px;
+		padding: 12px;
+		background: #2563eb;
+		color: #fff;
+		border: none;
+		border-radius: 8px;
+		font-size: 15px;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	input[type="submit"]:hover {
+		background: #1d4ed8;
+	}
+</style>
+</head>
+<body>
+	<form action="ls" method="post">
+		<header>
+			<h1>Student Registration</h1>
+		</header>
+		<label>Student Name:</label>
+		<input type="text" name="name">
+		<label>Age:</label>
+		<input type="text" name="age">
+		<label>Email ID:</label>
+		<input type="text" name="email">
+		<label>Gender : </label>
+		<input type="radio" name="gender" value="male"> Male
+		<input type="radio" name="gender" value="female"> Female
+		<label>Course : </label>
+		
+			<select name="course">
+				<option value="">-- Select Course --</option>
+				<option value="java">Java</option>
+				<option value="python">Python</option>
+				<option value="web">Web Development</option>
+			</select>
+			
+		<label>Study Mode :</label>
+			<input type="radio" name="mode" value="online"> Online
+			<input type="radio" name="mode" value="offline"> Offline
+			
+		<label>City : </label>
+			<select name="city">
+				<option value="">-- Select City --</option>
+				<option value="hydrabad">Hydrabad</option>
+				<option value="banagalore">Banagalore</option>
+				<option value="bubaneswar">Bubaneswar</option>
+			</select>
+			<input type="submit" value="Register Student">
+	</form>
+</body>
+</html>
